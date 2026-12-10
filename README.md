@@ -53,4 +53,4 @@ Through this assignment, I successfully practised 12 essential Linux command-lin
 
 7. GitHub Repository
 
-Repository Link: 
+Repository Link: https://github.com/vedantdalvi09/Linux_Basics
